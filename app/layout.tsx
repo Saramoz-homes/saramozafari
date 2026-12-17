@@ -20,11 +20,12 @@ const fontMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Saramoz Homes — Sara Mozafari, GTA Real Estate Agent",
+  metadataBase: new URL("https://saramoz.com"),
+  title: "Saramoz — Sara Mozafari, GTA Real Estate Agent",
   description:
     "Buy, sell or lease across the Greater Toronto Area with Sara Mozafari. Patient guidance, precise results and relationships built on trust.",
   openGraph: {
-    title: "Saramoz Homes",
+    title: "Saramoz",
     description: "Real estate in the Greater Toronto Area with Sara Mozafari.",
     type: "website",
     locale: "en_CA",

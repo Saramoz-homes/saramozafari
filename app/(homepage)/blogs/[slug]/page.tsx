@@ -17,7 +17,7 @@ export async function generateMetadata(props: PageProps<"/blogs/[slug]">): Promi
   const post = getInsight(slug)
   if (!post) return {}
   return {
-    title: `${post.title} — Saramoz Homes`,
+    title: `${post.title} — Saramoz`,
     description: post.summary,
   }
 }

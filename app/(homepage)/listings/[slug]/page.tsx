@@ -19,7 +19,7 @@ export async function generateMetadata(
   const p = getProperty(slug)
   if (!p) return {}
   return {
-    title: `${p.closed ? `${closedLabel(p)}: ` : ""}${p.title}, ${p.area} — Saramoz Homes`,
+    title: `${p.closed ? `${closedLabel(p)}: ` : ""}${p.title}, ${p.area} — Saramoz`,
     description: p.summary,
   }
 }

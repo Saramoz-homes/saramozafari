@@ -26,7 +26,7 @@ export async function subscribeToNewsletter(
 
   const apiKey = process.env.RESEND_API_KEY
   const to = process.env.NEWSLETTER_TO_EMAIL
-  const from = process.env.RESEND_FROM_EMAIL ?? "Saramoz Homes <onboarding@resend.dev>"
+  const from = process.env.RESEND_FROM_EMAIL ?? "Saramoz <onboarding@resend.dev>"
 
   if (!apiKey || !to) {
     console.error("[newsletter] Missing RESEND_API_KEY or NEWSLETTER_TO_EMAIL")

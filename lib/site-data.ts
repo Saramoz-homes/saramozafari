@@ -82,8 +82,8 @@ import blog4 from "@/assets/images/blog-4.jpg"
 /* -------------------------------------------------------------------------- */
 
 export const brand = {
-  name: "Saramoz Homes",
-  wordmark: "SARAMOZ HOMES",
+  name: "Saramoz",
+  wordmark: "SARAMOZ",
   agent: "Sara Mozafari",
   // The brokerage Sara is registered with at RECO, exactly as registered and
   // with the word "Brokerage". RECO requires it, clearly and prominently, on

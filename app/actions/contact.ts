@@ -60,7 +60,7 @@ export async function sendContactMessage(
   const apiKey = process.env.RESEND_API_KEY
   const to = process.env.CONTACT_TO_EMAIL ?? process.env.NEWSLETTER_TO_EMAIL
   const from =
-    process.env.RESEND_FROM_EMAIL ?? "Saramoz Homes <onboarding@resend.dev>"
+    process.env.RESEND_FROM_EMAIL ?? "Saramoz <onboarding@resend.dev>"
 
   if (!apiKey || !to) {
     console.error("[contact] Missing RESEND_API_KEY or CONTACT_TO_EMAIL")
